@@ -2,4 +2,4 @@
 
 # 2. Albums 
 
-# 3. Tags
+# 3. Comments
