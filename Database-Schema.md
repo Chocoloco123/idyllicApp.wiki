@@ -24,3 +24,12 @@
 | userId      | integer   | foreign key, not null |
 | title       | varchar   | not null              |
 
+# Images
+
+| column name | data type | details               |
+|-------------|-----------|-----------------------|
+| id          | integer   | primary key, not null |
+| userId      | integer   | foreign key, not null |
+| albumId     | integer   | foreign key, not null |
+| imageUrl    | varchar   | not null              |
+| content     | text      | not null              |
