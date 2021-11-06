@@ -15,6 +15,8 @@
 | userId      | integer   | foreign key, not null |
 | imageId     | integer   | foreign key, not null |
 | comment     | text      | not null              |
+- userId references users table
+- imageId references images table
 
 # Albums
 
@@ -23,6 +25,7 @@
 | id          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
 | title       | varchar   | not null              |
+- userId references users table
 
 # Images
 
@@ -33,3 +36,5 @@
 | albumId     | integer   | foreign key, not null |
 | imageUrl    | varchar   | not null              |
 | content     | text      | not null              |
+- userId references albums table
+- albumId references users table
