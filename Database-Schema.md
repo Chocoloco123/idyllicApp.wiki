@@ -33,8 +33,9 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
-| albumId     | integer   | foreign key, not null |
+| albumId     | integer   | foreign key           |
 | imageUrl    | varchar   | not null              |
-| content     | text      | not null              |
-- userId references albums table
-- albumId references users table
+| imageTitle  | varchar   |                       |
+| content     | text      |                       |
+- userId references users table
+- albumId references albums table
