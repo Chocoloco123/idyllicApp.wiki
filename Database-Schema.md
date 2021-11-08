@@ -13,12 +13,11 @@
 |-------------|-----------|-----------------------|
 | id          | integer   | primary key, not null |
 | userId      | integer   | foreign key, not null |
-| username    | varchar   | foreign key, not null |
 | imageId     | integer   | foreign key, not null |
 | comment     | text      | not null              |
 - userId references users table
 - imageId references images table
-- username references users table
+
 
 # Albums
 
