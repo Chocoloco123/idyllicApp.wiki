@@ -13,5 +13,5 @@ A set of tables that shows data relationships.
 ## [API Routes](https://github.com/Chocoloco123/idyllicApp/wiki/API-Routes)
 The Backend API routes to connect and interact with the database.
 
-## React Components
+## [React Components](https://github.com/Chocoloco123/idyllicApp/wiki/React-Components-List)
 A list of the React Components used with the Idyllic app.
