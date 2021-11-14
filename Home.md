@@ -10,7 +10,7 @@ A list of features that Idyllic offers to its users. This also includes future f
 ## [Database Schema](https://github.com/Chocoloco123/idyllicApp/wiki/Database-Schema)
 A set of tables that shows data relationships.
 
-## API Routes
+## [API Routes](https://github.com/Chocoloco123/idyllicApp/wiki/API-Routes)
 The Backend API routes to connect and interact with the database.
 
 ## React Components
